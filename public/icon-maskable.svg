@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="mBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#132a24" />
+      <stop offset="100%" stop-color="#0d1f2d" />
+    </linearGradient>
+    <linearGradient id="mAccentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="mCoreGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed background for maskable adaptive clipping -->
+  <rect width="512" height="512" fill="url(#mBgGrad)" />
+
+  <!-- Safe zone scaling (centered within 80% boundary, scale ~0.8) -->
+  <g transform="translate(51.2, 51.2) scale(0.8)">
+    <circle cx="256" cy="256" r="180" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-opacity="0.15" stroke-dasharray="8 8" />
+    <circle cx="256" cy="256" r="130" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-opacity="0.2" />
+
+    <!-- Outer Nodes -->
+    <circle cx="256" cy="116" r="14" fill="#2dd4bf" />
+    <line x1="256" y1="130" x2="256" y2="190" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" stroke-opacity="0.8" />
+
+    <circle cx="136" cy="326" r="14" fill="#38bdf8" />
+    <line x1="148" y1="316" x2="200" y2="280" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-opacity="0.8" />
+
+    <circle cx="376" cy="326" r="14" fill="#818cf8" />
+    <line x1="364" y1="316" x2="312" y2="280" stroke="#818cf8" stroke-width="4" stroke-linecap="round" stroke-opacity="0.8" />
+
+    <!-- Central Hexagonal Neural Shield -->
+    <polygon points="256,170 340,218 340,314 256,362 172,314 172,218" 
+             fill="url(#mCoreGlow)" 
+             stroke="url(#mAccentGrad)" 
+             stroke-width="7" 
+             stroke-linejoin="round" />
+
+    <!-- Inner Core -->
+    <polygon points="256,204 310,235 310,297 256,328 202,297 202,235" 
+             fill="#0f172a" 
+             stroke="#2dd4bf" 
+             stroke-width="3" 
+             stroke-linejoin="round" />
+
+    <!-- JAMKAI stylized monogram -->
+    <path d="M 234 235 L 256 257 L 278 235 M 256 257 L 256 302 M 240 302 L 272 302" 
+          stroke="url(#mAccentGrad)" 
+          stroke-width="6" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" 
+          fill="none" />
+
+    <circle cx="256" cy="256" r="8" fill="#ffffff" />
+    <circle cx="256" cy="256" r="4" fill="#2dd4bf" />
+
+    <circle cx="340" cy="218" r="7" fill="#f472b6" />
+    <circle cx="172" cy="218" r="7" fill="#2dd4bf" />
+    <circle cx="256" cy="362" r="7" fill="#818cf8" />
+  </g>
+</svg>

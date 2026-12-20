@@ -1,0 +1,6 @@
+{
+  "name": "JAMKAI Creator OS",
+  "description": "Sistema operativo de IA modular local-first con memoria persistente cifrada AES-256, motor multiagente OpenManus, inferencia dual y estudios de creación integral.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
